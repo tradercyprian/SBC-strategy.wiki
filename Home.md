@@ -1,8 +1,8 @@
 Hello Traders,
 
-before you start copying my strategy, there are a few things you need to know about it. So please read the following:
+Before you start copying my strategy, there are a few things you need to know about it. So please read the following:
 
-Be patient and copy for multiple months. Some months or even years will not work out strong, so be patient (see tables below, year 2019). If there is no good opportunity to trade, I just don´t trade.
+Be patient and copy for multiple months. If there is no good opportunity to trade, I just don´t trade.
 
 Start copying while there is no open position. Don`t cash out money while there is an open position.
 The amount of the position is calculated as a percentage of the balance.
